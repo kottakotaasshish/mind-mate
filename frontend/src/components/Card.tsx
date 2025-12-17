@@ -1,0 +1,7 @@
+import type { PropsWithChildren } from "react";
+
+type CardProps = PropsWithChildren<{ className?: string }>;
+
+export default function Card({ children, className = "" }: CardProps) {
+  return <div className={`feature-card ${className}`}>{children}</div>;
+}

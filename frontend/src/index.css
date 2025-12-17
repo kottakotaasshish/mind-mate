@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased text-[18px] md:text-[19px];
+  }
+  h1 {
+    @apply text-5xl md:text-6xl font-semibold tracking-tight;
+  }
+  h2 {
+    @apply text-3xl md:text-4xl font-semibold;
+  }
+  a {
+    @apply transition hover:opacity-90;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-screen-2xl mx-auto px-4 md:px-6;
+  }
+
+  .hero {
+    @apply rounded-3xl p-10 md:p-14 shadow-lg;
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 35%, #a78bfa 100%);
+    color: white;
+  }
+  .section {
+    @apply mt-10 md:mt-14;
+  }
+  .feature-card {
+    @apply rounded-2xl bg-white p-6 shadow-sm;
+  }
+  .primary-btn {
+    @apply rounded-xl bg-indigo-600 text-white px-6 py-3 font-medium shadow-sm hover:bg-indigo-500;
+  }
+  .subtle-btn {
+    @apply rounded-xl bg-white text-slate-800 px-6 py-3 font-medium shadow-sm hover:bg-slate-50;
+  }
+  .pill {
+    @apply text-sm px-2.5 py-1 rounded-full bg-white/20;
+  }
+}

@@ -128,3 +128,7 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # Dev CORS (ok for local demos)
 CORS_ALLOW_ALL_ORIGINS = True
+
+# JWT Settings
+SECRET_KEY = SECRET_KEY  # already exists, just used for JWT
+JWT_ALGORITHM = "HS256"
